@@ -66,9 +66,12 @@
         <div class="source-note" style="margin-top: 40px; padding: 20px 24px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--line);">
           <span class="t-label" style="font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-faint); display: block; margin-bottom: 10px;">&#9203; SOURCE LOG</span>
           <p style="color: var(--text-dim); font-size: 15px; line-height: 1.65; margin: 0;">
-            Scouted from live retail listings on <a href="https://www.tractorsupply.com/" target="_blank" rel="noopener">Tractor Supply Co.</a>,
-            <a href="https://sstack.com/" target="_blank" rel="noopener">Schneiders.com</a>, and
-            <a href="https://www.coastalfarm.com/" target="_blank" rel="noopener">Coastal Farm Supply</a>.
+            Scouted from live retail listings across <a href="https://www.tractorsupply.com/" target="_blank" rel="noopener">Tractor Supply Co.</a>,
+            <a href="https://www.smartpakequine.com/" target="_blank" rel="noopener">SmartPak Equine</a>,
+            <a href="https://www.doversaddlery.com/" target="_blank" rel="noopener">Dover Saddlery</a>,
+            <a href="https://www.chewy.com/" target="_blank" rel="noopener">Chewy</a>,
+            <a href="https://profchoice.com/" target="_blank" rel="noopener">Professional's Choice</a>,
+            and <a href="https://www.lemieux.com/" target="_blank" rel="noopener">LeMieux</a>.
             Prices are approximate listing snapshots — check the live listing before you buy.
           </p>
         </div>
@@ -142,43 +145,43 @@
 
   <script>
     const PRODUCTS = [
-      // GROOMING — all from Tractor Supply
+      // TRACTOR SUPPLY CO
       { id: 1,  name: "Tough1 3-Piece Grooming Kit",          price: "$29.99",  cat: "grooming", emoji: "🧴", color: "#2ef27c", desc: "Curry comb, mane comb, and hoof pick in one kit. The daily shed kit for the barn.", link: "https://www.tractorsupply.com/tsc/product/tough1-3-piece-grooming-kit" },
       { id: 2,  name: "Schneiders 4-in-1 Curry Comb",          price: "$14.99",  cat: "grooming", emoji: "🌀", color: "#38bdf8", desc: "The four-tools-in-one that curries, grooms, combs, and sheds — all in one pass.", link: "https://www.tractorsupply.com/tsc/product/schneiders-4-in-1-curry-comb" },
       { id: 3,  name: "Roma Curry Comb (metal)",            price: "$3.99",   cat: "grooming", emoji: "🌀", color: "#38bdf8", desc: "The round metal one that loosens mud and shedding hair in long swirls.", link: "https://www.tractorsupply.com/tsc/product/roma-curry-comb-horse-brush" },
-      { id: 4,  name: "Hoof Pick w/ Brush",            price: "$11.99",  cat: "grooming", emoji: "🦷", color: "#f2c14e", desc: "Cavities, not crows. Kick the packed gravel out before the shoe settles.", link: "https://www.tractorsupply.com/tsc/catalog/hoof-picks-scrapers" },
-      { id: 5,  name: "SWEAT Scraper",         price: "$14.99",  cat: "grooming", emoji: "🔵", color: "#38bdf8", desc: "The rubber blade that pulls sweat straight off — the daily machine check.", link: "https://www.tractorsupply.com/tsc/catalog/sweat-scrapers" },
+      { id: 4,  name: "SWEAT Scraper",         price: "$14.99",  cat: "grooming", emoji: "🔵", color: "#38bdf8", desc: "The rubber blade that pulls sweat straight off — the daily machine check.", link: "https://www.tractorsupply.com/tsc/catalog/sweat-scrapers" },
+      { id: 5,  name: "UltraCruz Mane Tail Detangler Spray",     price: "$15.99",  cat: "grooming", emoji: "💇", color: "#b388ff", desc: "Hydrolyzed silk proteins and vitamin E for softer, shinier manes and tails.", link: "https://www.tractorsupply.com/tsc/product/ultracruz-equine-detangler-spray-16-oz" },
       { id: 6,  name: "Mane 'n Tail Detangler Spray",         price: "$18.99",  cat: "grooming", emoji: "💇", color: "#b388ff", desc: "Friction-free slip for manes and tails. Works wet or dry, no tangles left behind.", link: "https://www.tractorsupply.com/tsc/product/mane-n-tail-detangler-32-fl-oz" },
-      { id: 7,  name: "Absorbine ShowSheen",           price: "$12.49",  cat: "grooming", emoji: "✨", color: "#f2c14e", desc: "The classic show shine spray. A quick spray and brush for the finish line.", link: "https://www.tractorsupply.com/tsc/product/absorbine-showsheen" },
-      { id: 8,  name: "UltraCruz Mane Tail Detangler",     price: "$15.99",  cat: "grooming", emoji: "💇", color: "#2ef27c", desc: "Hydrolyzed silk proteins and vitamin E for softer, shinier manes and tails.", link: "https://www.tractorsupply.com/tsc/product/ultracruz-equine-detangler-spray-16-oz" },
+      { id: 7,  name: "Formula 707 Apple Pellets",                 price: "$16.99",  cat: "feed",     emoji: "🍏", color: "#2ef27c", desc: "The high-value topper that makes bad feed taste like a reward. Calm horse, calm machine.", link: "https://www.tractorsupply.com/tsc/product/formula-707-apple-pellets" },
+      { id: 8,  name: "Manna Pro Sweet Care 14",       price: "$22.50",  cat: "feed",     emoji: "🌾", color: "#38bdf8", desc: "Balanced ration balancer. Two cups a day, and the rest is the floor.", link: "https://www.tractorsupply.com/tsc/product/manna-pro-sweet-care-14" },
+      { id: 9,  name: "UltraCruz Equine Natural Fly & Tick Spray", price: "$35.99", cat: "supplement", emoji: "🌿", color: "#1fb85c", desc: "Natural repellent for flies and ticks. One gallon covers the whole season.", link: "https://www.tractorsupply.com/tsc/product/ultracruz-equine-natural-fly-and-tick-spray-1-gal" },
+      { id: 10, name: "Cavalor Electrolyte Balance",              price: "$42.99",  cat: "supplement", emoji: "⚡", color: "#b388ff", desc: "The magnesium-vitamin B complex for the machine that runs hot.", link: "https://www.tractorsupply.com/tsc/product/cavalor-electrolyte-balance" },
+      { id: 11, name: "Cashel Crusader Fly Mask (no ears)",          price: "$31.99",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "The mask that sees through. Mesh face, no ears — the field standard for fly season.", link: "https://www.tractorsupply.com/tsc/product/cashel-crusader-horse-fly-mask-without-ears" },
+      { id: 12, name: "Tough1 Horse Hoof Trim Kit",           price: "$61.99",  cat: "gear",     emoji: "🔧", color: "#f2c14e", desc: "4-piece farrier set: nippers, clincher, rasps, and apron. All the hoof tools in one kit.", link: "https://www.tractorsupply.com/tsc/product/tough1-horse-hoof-trim-kit-4-pc" },
+      { id: 13, name: "Farnam Equi-Aid Psyllium",               price: "$42.99",  cat: "medicine", emoji: "🛡", color: "#b388ff", desc: "The immunostimulant and parasite support for the machine that carries the herd's weight.", link: "https://www.tractorsupply.com/tsc/product/farnam-equi-aid-natural-psyllium" },
+      { id: 14, name: "Absorbine Liniment",             price: "$13.95",  cat: "medicine", emoji: "🔵", color: "#0284c7", desc: "The old-school rub. Cold hosing and a hand full of the burn.", link: "https://www.tractorsupply.com/tsc/product/absorbine-liniment" },
 
-      // FEED
-      { id: 9,  name: "Formula 707 Apple Pellets",                 price: "$16.99",  cat: "feed",     emoji: "🍏", color: "#2ef27c", desc: "The high-value topper that makes bad feed taste like a reward. Calm horse, calm machine.", link: "https://www.tractorsupply.com/tsc/product/formula-707-apple-pellets" },
-      { id: 10, name: "Manna Pro Sweet Care 14",       price: "$22.50",  cat: "feed",     emoji: "🌾", color: "#38bdf8", desc: "Balanced ration balancer. Two cups a day, and the rest is the floor.", link: "https://www.tractorsupply.com/tsc/product/manna-pro-sweet-care-14" },
-      { id: 11, name: "Red Mills 12% Pelleted Feed",   price: "$17.75",  cat: "feed",     emoji: "🌾", color: "#38bdf8", desc: "The all-day pellet. Measured out, no waste, no guessing at the ration.", link: "https://www.tractorsupply.com/tsc/catalog/horse-feed" },
-      { id: 12, name: "Oxbow Simple Care Hay",               price: "$8.99/bale", cat: "feed",   emoji: "🌱", color: "#2ef27c", desc: "Alfalfa-grass mix. The calorie engine on the floor — leafy, green, real baseline.", link: "https://www.tractorsupply.com/tsc/catalog/horse-hay" },
+      // SMARTPAK
+      { id: 15, name: "SmartPak Classic Grooming Set",       price: "$44.95",  cat: "grooming", emoji: "🧴", color: "#2ef27c", desc: "8-piece kit with grooming tote — curry comb, brushes, hoof pick, scraper, mane comb. Everything in one box.", link: "https://www.smartpakequine.com/pt/smartpak-classic-grooming-set-25116" },
+      { id: 16, name: "Cavalor SoZen Calming Powder",                price: "$100.60",  cat: "supplement", emoji: "⚡", color: "#b388ff", desc: "Calming powder with hops and valerian. 400g tub for 28 days.", link: "https://www.smartpakequine.com/ps/cavalor-sozen-18224" },
+      { id: 17, name: "Cavalor Arti Motion Joint Support",               price: "$160.06",  cat: "supplement", emoji: "⚡", color: "#b388ff", desc: "Glucosamine, MSM, chondroitin — joint and tendon support for the active machine.", link: "https://www.smartpakequine.com/ps/cavalor-arti-motion--18386" },
+      { id: 18, name: "SmartPak SmartCalm Pellets",       price: "$59.90",  cat: "supplement", emoji: "⚡", color: "#b388ff", desc: "Tryptophan and magnesium pellets for the high-strung machine. 7.5 lb bag.", link: "https://www.chewy.com/smartpak-smartcalm-pellets-supplement/dp/3921750" },
 
-      // SUPPLEMENT
-      { id: 13, name: "VETERICYN FoamCare Shampoo",    price: "$24.99",  cat: "supplement", emoji: "🫧", color: "#0284c7", desc: "Medicated spray-on that lifts the itch and leaves a show-worthy shine.", link: "https://www.tractorsupply.com/tsc/product/vetericyn-foamcare-equine" },
-      { id: 14, name: "Manatees Horse Shampoo",        price: "$13.99",  cat: "supplement", emoji: "💧", color: "#b388ff", desc: "The soft-wash that keeps the coat supple between the medicated baths.", link: "https://www.tractorsupply.com/tsc/product/manatees-horse-shampoo" },
-      { id: 15, name: "UltraCruz Equine Natural Fly & Tick Spray", price: "$35.99", cat: "supplement", emoji: "🌿", color: "#1fb85c", desc: "Natural repellent for flies and ticks. One gallon covers the whole season.", link: "https://www.tractorsupply.com/tsc/product/ultracruz-equine-natural-fly-and-tick-spray-1-gal" },
-      { id: 16, name: "Cavalor Electrolyte Balance",              price: "$42.99",  cat: "supplement", emoji: "⚡", color: "#b388ff", desc: "The magnesium-vitamin B complex for the machine that runs hot.", link: "https://www.tractorsupply.com/tsc/product/cavalor-electrolyte-balance" },
-      { id: 17, name: "Farnam Repel-X Fly Spray",             price: "$13.47",  cat: "supplement", emoji: "🌿", color: "#1fb85c", desc: "Concentrated formula — just add water. One quart makes a full spray season.", link: "https://www.tractorsupply.com/tsc/product/farnam-repel-x-concentrated-fly-spray" },
-      { id: 18, name: "Absorbine Flys-X Natural Fly Repellent", price: "$18.99",  cat: "supplement", emoji: "🌿", color: "#1fb85c", desc: "Natural fly repellent with citronella and eucalyptus. 32 oz, spray and go.", link: "https://www.tractorsupply.com/tsc/product/absorbine-flys-x-natural-fly-repellent" },
+      // DOVER SADDLERY
+      { id: 19, name: "Professional's Choice Comfort Fly Mask",         price: "$26.95",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "Stretch Lycra fly mask with mesh eyes and ears. Comfort fit that holds all day.", link: "https://profchoice.com/i-23901522-comfort-fit-fly-mask.html" },
+      { id: 20, name: "WeatherBeeta ComFiTec Deluxe Fly Mask",          price: "$38.99",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "Durable mesh with ears and nose. The heavy-duty fly mask for hard use.", link: "https://www.doversaddlery.com/fly-masks/c/4302/" },
+      { id: 21, name: "WeatherBeeta ComFiTec Fly Sheet",          price: "$139.99",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "Breathable mesh fly sheet with detachable neck. Full body protection on turnout.", link: "https://www.doversaddlery.com/fly-sheets/c/4301/" },
 
-      // GEAR
-      { id: 19, name: "Cashel Crusader Fly Mask (no ears)",          price: "$31.99",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "The mask that sees through. Mesh face, no ears — the field standard for fly season.", link: "https://www.tractorsupply.com/tsc/product/cashel-crusader-horse-fly-mask-without-ears" },
-      { id: 20, name: "Professional's Choice Comfort Fly Mask",         price: "$21.99",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "Lycra fly mask without ears. Stretch fit, comfortable for all-day wear.", link: "https://www.tractorsupply.com/tsc/product/professionals-choice-comfort-fly-lycra-horse-fly-mask" },
-      { id: 21, name: "Cashel Economy Fly Mask (with ears)",       price: "$34.99",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "Full ear coverage with mesh face. The budget-friendly full mask.", link: "https://www.tractorsupply.com/tsc/product/cashel-economy-horse-fly-mask-with-ears" },
-      { id: 22, name: "Fly Boots (pair)",             price: "$19.95",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "The calf protection that stops the fly bite below the knee. Mesh and neoprene.", link: "https://www.tractorsupply.com/tsc/catalog/horse-fly-boots" },
-      { id: 23, name: "Tough1 Horse Hoof Trim Kit",           price: "$61.99",  cat: "gear",     emoji: "🔧", color: "#f2c14e", desc: "4-piece farrier set: nippers, clincher, rasps, and apron. All the hoof tools in one kit.", link: "https://www.tractorsupply.com/tsc/product/tough1-horse-hoof-trim-kit-4-pc" },
-      { id: 24, name: "DuMOR Equine Fly Spray",             price: "$31.99",  cat: "gear",     emoji: "🌿", color: "#1fb85c", desc: "One gallon of fly spray. Cover the herd for the whole season.", link: "https://www.tractorsupply.com/tsc/product/dumorsequine-fly-spray" },
+      // CHEWY
+      { id: 22, name: "Espree Aloe Herbal Fly Repellent",          price: "$14.08",  cat: "supplement", emoji: "🌿", color: "#1fb85c", desc: "Aloe-based natural fly spray. EPA-registered, ready-to-use. 32 oz bottle.", link: "https://www.chewy.com/espree-aloe-herbal-fly-repellent/dp/192433" },
+      { id: 23, name: "Absorbine ShowSheen",           price: "$12.49",  cat: "grooming", emoji: "✨", color: "#f2c14e", desc: "The classic show shine spray. A quick spray and brush for the finish line.", link: "https://www.chewy.com/absorbine-showsheen/dp/167328" },
+      { id: 24, name: "VETERICYN FoamCare Shampoo",    price: "$24.99",  cat: "supplement", emoji: "🫧", color: "#0284c7", desc: "Medicated spray-on that lifts the itch and leaves a show-worthy shine.", link: "https://www.chewy.com/vetericyn-foamcare-equine-medicated/dp/231517" },
+      { id: 25, name: "LeMieux ArmourShield Pro Fly Mask",          price: "$49.95",  cat: "gear",     emoji: "🛡", color: "#b388ff", desc: "The mask that sees through. UV mesh, ears, nose — the field standard.", link: "https://www.lemieux.com/horsewear/fly-protection/armourshield-pro-full-fly-mask" },
 
-      // MEDICINE
-      { id: 25, name: "Farnam Equi-Aid Psyllium",               price: "$42.99",  cat: "medicine", emoji: "🛡", color: "#b388ff", desc: "The immunostimulant and parasite support for the machine that carries the herd's weight.", link: "https://www.tractorsupply.com/tsc/product/farnam-equi-aid-natural-psyllium" },
-      { id: 26, name: "Absorbine Liniment",             price: "$13.95",  cat: "medicine", emoji: "🔵", color: "#0284c7", desc: "The old-school rub. Cold hosing and a hand full of the burn.", link: "https://www.tractorsupply.com/tsc/product/absorbine-liniment" },
-      { id: 27, name: "Cooling Liniment",           price: "$16.75",  cat: "medicine", emoji: "🔵", color: "#0284c7", desc: "The cooling relief for the joints that log the miles. Fast-absorbing, mentholated.", link: "https://www.tractorsupply.com/tsc/product/cooling-liniment" },
-      { id: 28, name: "Farnam Endure Gold Killer Fly Spray",              price: "$39.99",  cat: "medicine", emoji: "🌿", color: "#1fb85c", desc: "Kill-and-repellent formula for the worst fly seasons. One gallon, full coverage.", link: "https://www.tractorsupply.com/tsc/product/farnam-endure-gold-killer-fly-spray" },
+      // SCHNEIDERS / SSTACK
+      { id: 26, name: "Schneiders Hoof Pick w/ Brush",            price: "$11.99",  cat: "grooming", emoji: "🦷", color: "#f2c14e", desc: "Cavities, not crows. Kick the packed gravel out before the shoe settles.", link: "https://www.sstack.com/collections/horse-grooming-and-bathing-tools" },
+      { id: 27, name: "Cavalor Venus Performance Supplement",               price: "$64.69",  cat: "supplement", emoji: "⚡", color: "#b388ff", desc: "B-complex and electrolyte support for performance horses. 750g bag.", link: "https://www.smartpakequine.com/cavalor-1894pc" },
+      { id: 28, name: "Equiderma Neem & Aloe Natural Horse Spray",        price: "$18.99",  cat: "supplement", emoji: "🌿", color: "#1fb85c", desc: "Natural Neem-based fly repellent. Botanical protection for sensitive skin.", link: "https://www.chewy.com/b/alternative-fly-control-164934" },
     ];
 
     const CATEGORIES = [
