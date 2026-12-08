@@ -71,13 +71,13 @@ img { max-width: 100%; display: block; }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text); font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; font-size: 18px; }
 .brand .logo-badge {
   display: grid; place-items: center;
-  width: 148px; height: 50px;
+  width: 148px; height: 66px;
   border-radius: 10px;
   background: #f0f0f0;
   box-shadow: 0 2px 8px rgba(0,0,0,.3);
 }
 .brand .logo-badge img { width: 90%; height: 90%; object-fit: contain; }
-@media (max-width: 900px) { .brand .logo-badge { width: 110px; height: 38px; } }
+@media (max-width: 900px) { .brand .logo-badge { width: 110px; height: 49px; } }
 
 .topbar .spacer { flex: 1; }
 
